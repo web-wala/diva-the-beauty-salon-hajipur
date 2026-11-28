@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Diva The Beauty Salon — Bridal Makeup, Hair &amp; Nail Art in Hajipur</title>
+<meta name="description" content="Diva The Beauty Salon, Gopal Market, Hajipur — bridal makeup, hair transformation, nail art & nail art classes. Rated 3.7. Call +91 87893 44338." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --blush:#FDF6F2; --blush-2:#F9E8E2; --rose:#B76E79; --rose-deep:#9A5560;
+    --plum:#4A2438; --plum-deep:#351827; --gold:#C9A227;
+    --ink:#3D2A33; --muted:#7A6A71; --bg:#FFFDFC; --card:#FFFFFF; --line:#F0DCD6;
+    --green:#1D9D57; --red:#C0392B;
+    --shadow:0 12px 32px rgba(74,36,56,.10); --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--plum);line-height:1.12;margin:0}
+  a{color:var(--rose-deep)}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  .alt{background:var(--blush)}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{min-height:2rem}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,253,252,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(74,36,56,.06)}
+  .header-in{display:flex;align-items:center;gap:16px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--plum);min-width:0}
+  .brand-mark{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:28px;font-style:italic}
+  .brand-name{display:block;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:26px;line-height:1}
+  .brand-sub{display:block;font-size:12px;color:var(--muted);line-height:1.3;margin-top:3px;letter-spacing:.04em}
+  nav.main-nav{margin-left:auto;display:flex;gap:4px}
+  nav.main-nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+  nav.main-nav a:hover{background:var(--blush-2)}
+  .header-phone{display:flex;align-items:center;gap:12px;margin-left:8px}
+  .header-phone .num{color:var(--plum);font-weight:600;text-decoration:none;white-space:nowrap;font-size:16px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:999px;padding:12px 26px;min-height:48px;font-size:16px;border:0;cursor:pointer;transition:transform .12s ease,background .12s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-rose{background:var(--rose);color:#fff}
+  .btn-rose:hover{background:var(--rose-deep)}
+  .btn-wa{background:var(--green);color:#fff}
+  .btn-wa:hover{background:#128C4B}
+  .btn-outline{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+  .btn-outline:hover{background:var(--plum);color:#fff}
+  .btn-plum{background:var(--plum);color:#fff}
+  .btn-plum:hover{background:var(--plum-deep)}
+  .btn-sm{padding:8px 18px;min-height:40px;font-size:15px}
+
+  .hero{background:linear-gradient(160deg,var(--blush) 0%,#FBEEE8 100%);padding:60px 0 68px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--rose-deep);font-weight:600;letter-spacing:.12em;font-size:13px;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+  .hero h1{font-size:clamp(38px,5vw,56px);font-weight:700}
+  .hero h1 em{color:var(--rose);font-style:italic}
+  .hero p.lede{font-size:19px;color:var(--muted);margin:18px 0 8px;max-width:34em}
+  .rating-row{display:flex;align-items:center;gap:8px;margin:6px 0 4px;font-weight:600;color:var(--plum)}
+  .rating-row .stars{color:var(--gold);letter-spacing:2px;font-size:18px}
+  .status-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 26px}
+  .status-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-weight:600;font-size:14.5px;box-shadow:var(--shadow)}
+  .status-dot{width:10px;height:10px;border-radius:50%;background:#8A97A5;flex:0 0 auto}
+  .status-badge.open .status-dot{background:#2FE07C;box-shadow:0 0 0 4px rgba(47,224,124,.22)}
+  .status-badge.closed .status-dot{background:#FF6B5E;box-shadow:0 0 0 4px rgba(255,107,94,.20)}
+  .status-note{font-size:14.5px;color:var(--muted)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-photo{border-radius:50% 50% 20px 20px;overflow:hidden;box-shadow:0 24px 50px rgba(74,36,56,.22);border:6px solid #fff}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/4.4}
+  .hero-photo figcaption{background:var(--plum);color:#EAD9DE;font-size:12.5px;padding:8px 14px;text-align:center}
+
+  .trust{background:var(--plum);color:#fff}
+  .trust-in{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;padding:18px 0}
+  .trust-item{display:inline-flex;align-items:center;gap:9px;font-weight:500;font-size:16px}
+
+  .sec-head{max-width:720px;margin-bottom:34px}
+  .sec-head h2{font-size:clamp(30px,3.6vw,40px);font-weight:700}
+  .sec-head h2 em{color:var(--rose);font-style:italic}
+  .sec-head p{color:var(--muted);margin:10px 0 0;font-size:17.5px}
+  .sec-head .rule{width:64px;height:3px;border-radius:2px;background:var(--rose);margin-top:16px}
+
+  .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .service-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .service-card img{width:100%;height:230px;object-fit:cover}
+  .service-body{padding:26px 26px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .service-tag{align-self:flex-start;background:var(--blush-2);color:var(--rose-deep);font-weight:600;letter-spacing:.08em;font-size:13px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+  .service-body h3{font-size:28px}
+  .service-body p{margin:0;color:var(--muted)}
+  .service-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .why-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);text-align:center}
+  .why-icon{width:52px;height:52px;border-radius:50%;background:var(--blush-2);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:26px}
+  .why-card h3{font-size:23px;margin-bottom:8px}
+  .why-card p{margin:0;color:var(--muted)}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .gallery-grid figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  .gallery-grid img{width:100%;height:190px;object-fit:cover}
+  .sample-note{margin-top:14px;font-size:14.5px;color:var(--muted);font-style:italic}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+  .panel h3{font-size:26px;margin-bottom:18px}
+  table.timings{width:100%;border-collapse:collapse;font-size:16px}
+  table.timings td{padding:11px 10px;border-bottom:1px solid var(--line)}
+  table.timings tr:last-child td{border-bottom:0}
+  table.timings td.day{font-weight:600}
+  table.timings td.time{text-align:right;color:var(--muted)}
+  table.timings tr.today td{background:var(--blush-2)}
+  table.timings tr.today td.day{color:var(--rose-deep)}
+  table.timings tr.today td.time{color:var(--ink);font-weight:700}
+  .today-pill{display:inline-block;background:var(--rose);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.05em;padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:2px;text-transform:uppercase}
+  .visit-line{display:flex;gap:12px;align-items:flex-start;margin-bottom:18px}
+  .visit-line .lbl{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .visit-line .val{font-size:17.5px;font-weight:500}
+  .visit-line a.val{color:var(--ink);text-decoration:none}
+  .visit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+
+  .enquiry{background:linear-gradient(160deg,var(--plum) 0%,var(--plum-deep) 85%)}
+  .enquiry .sec-head h2{color:#fff}
+  .enquiry .sec-head h2 em{color:#E8B4BC}
+  .enquiry .sec-head p{color:#D9C2C9}
+  .form-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px;max-width:680px}
+  .field{margin-bottom:18px}
+  .field label{display:block;font-weight:600;margin-bottom:7px;font-size:15.5px}
+  .field input,.field select,.field textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+  .field textarea{min-height:96px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--rose);outline-offset:1px;border-color:var(--rose)}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .form-error{display:none;background:#FDECEA;color:#8F2318;border-radius:8px;padding:10px 14px;font-weight:600;margin-bottom:16px;font-size:15px}
+  .form-note{font-size:14px;color:var(--muted);margin-top:14px}
+
+  footer{background:var(--plum-deep);color:#D9C2C9;padding:40px 0 110px}
+  footer .f-name{font-family:"Cormorant Garamond",serif;font-size:24px;color:#fff;font-weight:700}
+  footer p{margin:8px 0;font-size:15px}
+  footer a{color:#fff}
+  .demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#B99AA4}
+
+  .sticky-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.14);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .sticky-bar a{flex:1;min-height:50px;font-size:15.5px;padding:10px 8px}
+
+  @media (max-width:900px){
+    nav.main-nav{display:none}
+    .header-phone .num{display:none}
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .service-grid{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+    .two-col{grid-template-columns:1fr}
+    .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    section{padding:48px 0}
+  }
+  @media (max-width:640px){
+    .form-row{grid-template-columns:1fr}
+    .sticky-bar{display:flex}
+    .brand-sub{display:none}
+    .brand-name{font-size:23px}
+    .hero-cta .btn{flex:1 1 100%}
+    footer{padding-bottom:120px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Diva The Beauty Salon — home">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span>
+        <span class="brand-name">Diva The Beauty Salon</span>
+        <span class="brand-sub">Bridal · Hair · Nails · Gopal Market, Hajipur</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#why">Why Diva</a>
+      <a href="#timings">Timings</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#enquiry">Book Now</a>
+    </nav>
+    <div class="header-phone">
+      <a class="num" href="tel:+918789344338">+91 87893 44338</a>
+      <a class="btn btn-rose btn-sm" href="tel:+918789344338">Call Now</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" style="padding-top:56px;">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Beauty Salon · Hajipur</span>
+        <h1>Beautiful you, <em>every day.</em></h1>
+        <p class="lede">Diva The Beauty Salon — Hajipur mein bridal makeup, hair transformation aur nail art ke liye trusted naam. Har look mein elegance, har visit mein pampering.</p>
+        <div class="rating-row"><span class="stars" aria-hidden="true">★★★☆</span><span>3.7 rating · 3 reviews</span></div>
+        <div class="status-row">
+          <span class="status-badge" id="statusBadge"><span class="status-dot"></span><span id="statusText">Timing check ho raha hai…</span></span>
+          <span class="status-note">Rozana · 10:30 AM – 7:30 PM</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-rose" href="#enquiry">Book an Appointment</a>
+          <a class="btn btn-outline" href="tel:+918789344338">+91 87893 44338</a>
+          <a class="btn btn-wa" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20mein%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">WhatsApp Karein</a>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sample photo: hair styling in a salon" loading="lazy" />
+        <figcaption>Sample photo — salon mein hair styling</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap trust-in">
+      <span class="trust-item">✦ Bridal Makeup Specialist</span>
+      <span class="trust-item">✦ Hair Transformation</span>
+      <span class="trust-item">✦ Nail Art &amp; Classes</span>
+      <span class="trust-item">✦ Gopal Market, Hajipur</span>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Our <em>Services</em></h2>
+        <p>Bridal se lekar rozana ke pampering tak — har service mein care aur perfection. Slot aur details ke liye WhatsApp karein.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sample photo: bridal makeup" loading="lazy" />
+          <div class="service-body">
+            <span class="service-tag">Most Loved</span>
+            <h3>Bridal Makeup</h3>
+            <p>Aapke khaas din ke liye perfect bridal look — Diva bridal makeup ke liye Hajipur mein jaani jaati hai.</p>
+            <div class="service-actions">
+              <a class="btn btn-plum btn-sm" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20mein%20bridal%20makeup%20book%20karna%20hai." target="_blank" rel="noopener">Book Bridal Makeup</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sample photo: hair transformation and styling" loading="lazy" />
+          <div class="service-body">
+            <span class="service-tag">Hair</span>
+            <h3>Hair Transformation</h3>
+            <p>Haircut, styling aur complete hair transformation — naya look, naya confidence.</p>
+            <div class="service-actions">
+              <a class="btn btn-plum btn-sm" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20mein%20hair%20transformation%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sample photo: nail art" loading="lazy" />
+          <div class="service-body">
+            <span class="service-tag">Nails</span>
+            <h3>Nail Art</h3>
+            <p>Beautiful nail art aur nail care — har occasion ke liye perfect nails.</p>
+            <div class="service-actions">
+              <a class="btn btn-plum btn-sm" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20mein%20nail%20art%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sample photo: beauty salon interior" loading="lazy" />
+          <div class="service-body">
+            <span class="service-tag">Learn</span>
+            <h3>Nail Art Classes</h3>
+            <p>Nail art seekhna hai? Diva mein nail art classes bhi hoti hain — batch aur details ke liye sampark karein.</p>
+            <div class="service-actions">
+              <a class="btn btn-plum btn-sm" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20ki%20nail%20art%20classes%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why <em>Diva?</em></h2>
+        <p>Gopal Market, Hajipur mein located — aaram se aayein, relax karein, aur beautiful hokar jayein.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon" aria-hidden="true">💄</div>
+          <h3>Bridal Specialist</h3>
+          <p>Bridal makeup ke liye Hajipur mein best parlour ke roop mein jaani jaati hai.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon" aria-hidden="true">✨</div>
+          <h3>Complete Care</h3>
+          <p>Hair, nails aur makeup — sab kuch ek hi jagah, ek hi visit mein.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon" aria-hidden="true">📅</div>
+          <h3>Easy Slots</h3>
+          <p>Call ya WhatsApp par slot book karein — apne time par aayein.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Gallery</h2>
+        <p>Salon aur hamare kaam ki ek jhalak.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="gallery-grid">
+        <figure><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sample photo: hair styling in a salon" loading="lazy" /></figure>
+        <figure><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sample photo: bridal makeup" loading="lazy" /></figure>
+        <figure><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sample photo: nail art" loading="lazy" /></figure>
+        <figure><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sample photo: beauty salon interior" loading="lazy" /></figure>
+      </div>
+      <p class="sample-note">Note: Upar di gayi photos sample photos hain, jo salon ke mahaul ko darshane ke liye lagayi gayi hain.</p>
+    </div>
+  </section>
+
+  <section id="timings" class="alt">
+    <div class="wrap two-col">
+      <div class="panel">
+        <h3>Salon Timings</h3>
+        <table class="timings" id="timingsTable">
+          <tbody>
+            <tr data-day="1"><td class="day">Monday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="2"><td class="day">Tuesday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="3"><td class="day">Wednesday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="4"><td class="day">Thursday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="5"><td class="day">Friday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="6"><td class="day">Saturday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+            <tr data-day="0"><td class="day">Sunday</td><td class="time">10:30 AM – 7:30 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel" id="visit">
+        <h3>Visit Us</h3>
+        <div class="visit-line">
+          <div><div class="lbl">Address</div><div class="val">Gopal Market, Hajipur, Bihar 844101</div></div>
+        </div>
+        <div class="visit-line">
+          <div><div class="lbl">Phone</div><a class="val" href="tel:+918789344338">+91 87893 44338</a></div>
+        </div>
+        <div class="visit-line">
+          <div><div class="lbl">Instagram</div><a class="val" href="https://www.instagram.com/divathebeautysalon" target="_blank" rel="noopener">@divathebeautysalon</a></div>
+        </div>
+        <div class="visit-actions">
+          <a class="btn btn-rose btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Diva%20The%20Beauty%20Salon%20Gopal%20Market%20Hajipur%20Bihar%20844101" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20mein%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">WhatsApp Karein</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="enquiry" id="enquiry">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Book an <em>Appointment</em></h2>
+        <p>Form bhariye — aapki booking enquiry seedha Diva The Beauty Salon ke WhatsApp par pahunch jayegi.</p>
+      </div>
+      <div class="form-card">
+        <div class="form-error" id="formError">Please apna naam aur mobile number bhariye.</div>
+        <form id="enquiryForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">Aapka Naam *</label>
+              <input id="fName" name="name" type="text" placeholder="Apna naam likhiye" required />
+            </div>
+            <div class="field">
+              <label for="fPhone">Mobile Number *</label>
+              <input id="fPhone" name="phone" type="tel" placeholder="10-digit mobile number" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="fService">Service</label>
+            <select id="fService" name="service">
+              <option value="">Select karein</option>
+              <option>Bridal Makeup</option>
+              <option>Hair Transformation</option>
+              <option>Nail Art</option>
+              <option>Nail Art Classes</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fMsg">Message (optional)</label>
+            <textarea id="fMsg" name="message" placeholder="Preferred date/time ya koi sawaal…"></textarea>
+          </div>
+          <button class="btn btn-rose" type="submit" style="width:100%;">WhatsApp par Booking Bhejein</button>
+          <p class="form-note">Submit karte hi WhatsApp khul jayega — enquiry Diva The Beauty Salon (+91 87893 44338) ko jayegi.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-name">Diva The Beauty Salon</div>
+    <p>Beauty Salon · Gopal Market, Hajipur, Bihar 844101</p>
+    <p>Phone: <a href="tel:+918789344338">+91 87893 44338</a> · Timings: 10:30 AM – 7:30 PM (rozana) · Rating: 3.7 (3 reviews)</p>
+    <p class="demo-note">Ye ek demo website hai, jo Web Wala dwara Diva The Beauty Salon ke liye banayi gayi hai. Photos sample hain; timings, rating aur contact details salon ki listing se liye gaye hain.</p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-rose" href="tel:+918789344338">Call Now</a>
+  <a class="btn btn-wa" href="https://wa.me/918789344338?text=Namaste%2C%20mujhe%20Diva%20The%20Beauty%20Salon%20mein%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  // Hours: 10:30 AM (630) – 7:30 PM (1170), every day
+  var OPEN = 630, CLOSE = 1170;
+  function fmt(mins){
+    var h = Math.floor(mins/60), m = mins%60, ap = h >= 12 ? 'PM' : 'AM';
+    h = h % 12; if(h === 0) h = 12;
+    return h + ':' + (m < 10 ? '0' : '') + m + ' ' + ap;
+  }
+  var now = new Date();
+  var today = now.getDay();
+  var mins = now.getHours()*60 + now.getMinutes();
+  var badge = document.getElementById('statusBadge');
+  var text = document.getElementById('statusText');
+  if(mins >= OPEN && mins < CLOSE){
+    badge.classList.add('open');
+    text.textContent = 'Abhi Khula Hai · Closes ' + fmt(CLOSE);
+  } else {
+    badge.classList.add('closed');
+    text.textContent = mins < OPEN ? 'Abhi Band Hai · Opens ' + fmt(OPEN) + ' today' : 'Abhi Band Hai · Opens ' + fmt(OPEN) + ' tomorrow';
+  }
+  var rows = document.querySelectorAll('#timingsTable tr[data-day]');
+  rows.forEach(function(r){
+    if(parseInt(r.getAttribute('data-day'), 10) === today){
+      r.classList.add('today');
+      var dayCell = r.querySelector('td.day');
+      var pill = document.createElement('span');
+      pill.className = 'today-pill';
+      pill.textContent = 'Today';
+      dayCell.appendChild(pill);
+    }
+  });
+  var form = document.getElementById('enquiryForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
+    var svc = document.getElementById('fService').value;
+    var msg = document.getElementById('fMsg').value.trim();
+    var err = document.getElementById('formError');
+    if(!name || !phone){ err.style.display = 'block'; return; }
+    err.style.display = 'none';
+    var text = 'Namaste, main ' + name + ' hoon (' + phone + '). Mujhe Diva The Beauty Salon mein appointment book karni hai.'
+      + (svc ? ' Service: ' + svc + '.' : '')
+      + (msg ? ' Message: ' + msg : '');
+    window.open('https://wa.me/918789344338?text=' + encodeURIComponent(text), '_blank');
+  });
+})();
+</script>
+</body>
+</html>
